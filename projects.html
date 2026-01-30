@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Projects</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ABHAY MAHAWAR - Portfolio</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="photo.html">Photos</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+                <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="projects">
+            <h1>My Projects</h1>
+            <div class="project-grid">
+                <div class="project">
+                    <h3>Project 1: C++ Electricity-Billing Genrator</h3>
+                    <p>A C++ program that generates an electricity bill based on units consumed using predefined tariff slabs.”
+“The program takes user input, calculates total charges, and displays the final payable amount.”</p>
+                    <button class="btn-primary" onclick="window.open('https://github.com/abhay-mahawar20/electricity-billing.git')">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 2: JAVA Pattans</h3>
+                    <p>1. Rectangle 2. Square 3. Hollow Square 4. Right Half Pyramid 5. Diamond 6. Butterfly 7. Hollow Hourglass 8. Mirror Image Triangle 9. Swastika 10. X Pattern etc</p>
+                    <button class="btn-primary" onclick="window.open('https://github.com/abhay-mahawar20/patterns.git')">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 3: >HTML,CSS & JAVA SCRIP <b>E-commerce</b></h3>
+                    <p>A fully functional online store with HTML, CSS, and JavaScript. Features product catalog, shopping cart functionality, checkout system, and order management. Demonstrates understanding of e-commerce concepts and user experience design.</p>
+                    <button class="btn-primary" onclick="window.open('https://cheerful-crepe-06dfe1.netlify.app/')">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 4: AR website use of html & css</h3>
+                    <p>Augmented Reality (AR): Overlays digital info onto real world using devices. Enhances user experience with interactive visuals, sounds & data. Transforms industries: education, gaming, healthcare & more."</p>
+                    <button class="btn-primary" onclick="window.open('https://github.com/abhay-mahawar20/AR.git')">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 5:ASCII Pattern</h3>
+                    <p>nding ASCII patterns.This project is a simple ASCII Art Generator written in Java.
+It allows users to display alphabets, numbers, special symbols, and custom ranges in ASCII art style.
+
+The program uses the Scanner class to take input from the user and display the correspo</p>
+                    <button class="btn-primary" onclick="window.open('https://github.com/abhay-mahawar20/ascii.git')">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 6: Ai agent on study reminder</h3>
+                    <p>AI Agent for Study Reminder (n8n Workflow) 📘 Overview This project is an AI-powered Study Reminder Agent built using n8n (no-code automation tool). The agent helps students manage study schedules, stay consistent, and receive smart reminders across platforms like Telegram/WhatsApp. The AI agent analyzes subjects, timing, priority, and user patterns to deliver intelligent, personalized study reminders.</p>
+                    <button class="btn-primary" onclick="window.open('https://github.com/abhay-mahawar20/ai-agent-on-study-reminder.git')">View Project</button>
+                </div>
+            </div>
+        </section>
+        <!-- Modal for project details -->
+        <div id="project-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modal-title"></h2>
+                <p id="modal-description"></p>
+                <a href="#" id="modal-link" class="btn">View Live</a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text">
+                <p>&copy; 2026 Abhay Mahawar. All rights reserved. | <a href="https://www.dezyneecole.com/" target="_blank">Dezyne E'cole</a></p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/abhay_mahawar20/" target="_blank" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://github.com/abhay-mahawar20" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/abhay-mahawar-68a6423a2" target="_blank" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://web.whatsapp.com/" target="_blank" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
